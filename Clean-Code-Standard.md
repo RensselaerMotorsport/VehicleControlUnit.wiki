@@ -38,7 +38,7 @@ Good comments clarify intent.
 # Include files (.h)
 * In this order.
 
-### Include guards:
+## Include guards:
 * Each .h file must have include guards.
 * Format:
 ```c
@@ -46,7 +46,7 @@ Good comments clarify intent.
 #define RENSSELAERMOTORSPORT_FILE_NAME_H
 ```
 
-### Includes:
+## Includes:
 * Standard library before local includes.
 * Space between standard library and local includes.
 ```c
@@ -55,7 +55,7 @@ Good comments clarify intent.
 #include "local.h"
 ```
 
-### Enums:
+## Enums:
 * Each type should be capitalized.
 ```c
 typedef enum {
@@ -65,7 +65,7 @@ typedef enum {
 } Type;
 ```
 
-### Structs:
+## Structs:
 * Each struct should have a meaningful name and be documented if necessary.
 ```c
 /**
@@ -77,7 +77,7 @@ typedef struct {
 } Object;
 ```
 
-### Function declarations:
+## Function declarations:
 * Header files should only contain function declarations, not implementations.
 * **Function documentation should be included above the function declaration.**.
 * Multi line Doxygen comment style.
@@ -92,6 +92,6 @@ typedef struct {
 int add(int num1, int num2);
 ```
 
-### Include Gard Ending:
+## Include Gard Ending:
 * Include a comment with the name of the definition at the end of the include guard.
 `#endif // RENSSELAERMOTORSPORT_EXTERNAL_SYSTEM_H`
