@@ -36,7 +36,6 @@ Good comments clarify intent.
 - Long conditionals should have an explanatory comment
 
 # Include files (.h)
-* In this order.
 
 ## Include guards:
 * Each .h file must have include guards.
@@ -97,4 +96,41 @@ int add(int num1, int num2);
 `#endif // RENSSELAERMOTORSPORT_EXTERNAL_SYSTEM_H`
 
 # C files (.c)
-_To be added soon_
+
+## Includes:
+* .h file of current .c at top.
+* Local includes before standard library. 
+* Space between standard library and local includes.
+```c
+#include "local.h"
+
+#include <string.h>
+```
+
+## Comments
+### Inline Comments
+
+- Use inline comments sparingly to clarify code. Place inline comments on a new line above the code if they are long.
+```c
+// Increment the counter
+counter++;
+
+// Check if the user is logged in and has the correct permissions
+if (user_is_logged_in && user_has_permission) {
+        // code
+    }
+```
+
+### Block Comments
+
+- Use block comments to describe more complex logic or provide detailed explanations.
+```c
+/*
+ * This function processes the input data and applies the necessary
+ * transformations. It is crucial to ensure that the data is validated
+ * before processing to avoid any runtime errors.
+ */
+void processData() {
+    // code
+}
+```
