@@ -1,0 +1,79 @@
+_Always code as if the person who ends up maintaining your code is a violent psychopath who knows where you live._
+
+# General Standards
+
+Coding standards are a set of guidelines, best practices, programming styles and conventions that developers adhere to when writing source code and documentation for a project.
+
+## Purpose
+
+- Readability - Minimize the time it takes for someone, including the author, to gain a sufficient understanding of the code.
+- Maintainability - Stems from readability
+- Avoidance of Errors - Highlight problems and make bugs stand-out [...] visible to everyone. [REF](https://www.joelonsoftware.com/2005/05/11/making-wrong-code-look-wrong/)
+
+## Line Length
+
+~80 characters
+
+## Naming Conventions
+
+All code entities (variables, functions, classes, etc) should be named descriptively where possible. In the tradeoff between meaningfulness and shortness, give priority to meaningfulness.
+
+- Constants and Enums - CAPITAL_SNAKE_CASE
+- Variables - camelCase
+- Public Methods - camelCase
+- Private Methods - camelCase
+- Structs - StudlyCaps
+
+One character variable names should only be used in loops or as temporary variables.
+
+## Comments
+
+Good comments clarify intent.
+
+- A FIXME comment is used to make a note that you intend to return and address. So you can grep/search for one word and see the complete list.
+- Comments should be included to explain why a convention has not been applied, a novel solution or unique constraints
+- Comments should not be long and overly complicated.
+- Long conditionals should have an explanatory comment
+
+# Include files (.h)
+* In this order.
+
+### Include guards:
+* Each .h file must have include guards.
+* Format:
+```c
+#ifndef RENSSELAERMOTORSPORT_FILE_NAME_H
+#define RENSSELAERMOTORSPORT_FILE_NAME_H
+```
+
+### Includes:
+* Standard library before local includes.
+* Space between standard library and local includes.
+```c
+#include <string.h>
+
+#include "local.h"
+```
+
+### Enums:
+* Each type should be capitalized.
+```c
+typedef enum {
+    ONE,
+    TWO,
+    THREE
+} Type;
+```
+
+### Structs:
+* Something should go here
+```c
+typedef struct {
+    int num;
+    bool on;
+} Object;
+```
+
+### Function declarations:
+* Should only be the declaration. No implementation.
+* **Function documentation goes here above the function**.
