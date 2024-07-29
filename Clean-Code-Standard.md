@@ -66,8 +66,11 @@ typedef enum {
 ```
 
 ### Structs:
-* Something should go here
+* Each struct should have a meaningful name and be documented if necessary.
 ```c
+/**
+ * @brief Represents an object with a number and a boolean status.
+ */
 typedef struct {
     int num;
     bool on;
@@ -75,5 +78,20 @@ typedef struct {
 ```
 
 ### Function declarations:
-* Should only be the declaration. No implementation.
-* **Function documentation goes here above the function**.
+* Header files should only contain function declarations, not implementations.
+* **Function documentation should be included above the function declaration.**.
+* Multi line Doxygen comment style.
+```c
+/**
+ * @brief Adds two numbers.
+ *
+ * @param num1 The fist number to be added.
+ * @param num2 The second number to be added.
+ * @ return sum The total from the calculation.
+ */
+int add(int num1, int num2);
+```
+
+### Include Gard Ending:
+* Include a comment with the name of the definition at the end of the include guard.
+`#endif // RENSSELAERMOTORSPORT_EXTERNAL_SYSTEM_H`
