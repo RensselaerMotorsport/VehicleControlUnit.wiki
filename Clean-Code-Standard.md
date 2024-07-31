@@ -54,6 +54,9 @@ Good comments clarify intent.
 #include "local.h"
 ```
 
+## Defines
+* Define constants and other needed definitions here.
+
 ## Enums:
 * Each type should be capitalized.
 ```c
