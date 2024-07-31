@@ -14,6 +14,11 @@ Coding standards are a set of guidelines, best practices, programming styles and
 
 ~80 characters
 
+## Tabs v.s. Spaces
+2 options:
+- Tab equivalent to 4 spaces
+- 4 spaces
+
 ## Naming Conventions
 
 All code entities (variables, functions, classes, etc) should be named descriptively where possible. In the tradeoff between meaningfulness and shortness, give priority to meaningfulness.
@@ -137,3 +142,20 @@ void processData() {
     // code
 }
 ```
+
+### Logic
+- If else statements should be exasperated.
+- Use guard clauses where possible.
+```c
+if (/* boolean expression */) {
+    // some logic
+}
+else if (/* boolean expression */) {
+    // other logic
+}
+else {
+    // other other logic
+}
+```
+
+_Be Reasonable_
